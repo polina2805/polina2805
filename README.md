@@ -104,8 +104,8 @@
 ## 📫 Контакты
 
 - GitHub: [@polina2805](https://github.com/polina2805)
-- Email: добавлю позже
-- Telegram: добавлю позже
+- Email: pol.ina2005@mail.ru
+- Telegram: @godardge
 
 ---
 
